@@ -1,5 +1,5 @@
 # 概要
-JSONで保存するツイートに相当するオブジェクト
+JSONで保存するツイートに相当するオブジェクト。iDXとCeramic Networkを合わせると本人確認のロジックをお任せできそう
 
 ## Ceramic Network
 以下[こちら](https://developers.ceramic.network/learn/advanced/overview/)より
