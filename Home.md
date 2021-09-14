@@ -9,5 +9,5 @@
 
 # 過去に作ったP2Pツイッター
 * https://github.com/KingYoSun/frepla
-* APPSYNC(AWS)のWebSocket機能をシグナリングサーバー代わりにしてWebRTC経由でのP2Pミニブログを作った
+* AppSync(AWS)のWebSocket機能をシグナリングサーバー代わりにしてWebRTC経由でのP2Pミニブログを作った
 * ツイートをJSON形式にして各自のindexedDBに保存し、共有する仕様
