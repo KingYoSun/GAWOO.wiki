@@ -1,0 +1,2 @@
+# 接続
+* 手動WebRTC接続用の設定ファイルを吐き出して読み込めるようにする？[参考](https://qiita.com/yusuke84/items/43a20e3b6c78ae9a8f6c)
