@@ -1,5 +1,5 @@
 # 概要
-* IPFSにEthereumアカウントの秘密鍵から生成したPGP証明書をつけたJSONを保存する
+* IPFS or SwarmにEthereumアカウントの秘密鍵から生成したPGP証明書をつけたJSONを保存する
 
 
 -------------------ceramic networkについて-------------------------
