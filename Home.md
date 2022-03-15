@@ -15,6 +15,9 @@
 * 投稿シェア
 * 投稿に署名をつける
 * 鍵垢
+* 投稿検索機能
+* 投稿のpinning
+* pinning中のファイル管理
 
 # 過去に作ったP2Pツイッター
 * https://github.com/KingYoSun/frepla
