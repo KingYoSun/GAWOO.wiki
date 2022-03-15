@@ -4,6 +4,7 @@
 -------------------DagJWSについて---------------------------
 * https://developers.ceramic.network/reference/core-clients/did-jsonrpc/
 * https://ceramicnetwork.github.io/js-did/classes/did.html#createdagjwe
+* https://github.com/ceramicnetwork/js-dag-jose
 
 -------------------ceramic networkについて-------------------------
 * JSONで保存するツイートに相当するオブジェクト。iDXとCeramic Networkを合わせると本人確認のロジックをお任せできそう
