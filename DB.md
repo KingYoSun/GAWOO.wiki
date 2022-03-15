@@ -1,1 +1,1 @@
-ER図はdraw.ioあたりで書く？
+sqlite3 + prismaでmainプロセスを経由するようにする
