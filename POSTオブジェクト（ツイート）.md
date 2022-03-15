@@ -1,5 +1,8 @@
 # 概要
-* IPFSにEthereumアカウントの秘密鍵から生成したPGP証明書をつけたJSONを保存する
+* IPFSにDagJWSで署名する
+
+-------------------DagJWSについて---------------------------
+https://developers.ceramic.network/reference/core-clients/did-jsonrpc/
 
 
 -------------------ceramic networkについて-------------------------
