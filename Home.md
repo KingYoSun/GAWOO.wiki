@@ -10,6 +10,7 @@
 * 画像投稿
 * フォロー・フォロワー
 * 投稿シェア
+* 投稿に署名をつける
 
 # 過去に作ったP2Pツイッター
 * https://github.com/KingYoSun/frepla
